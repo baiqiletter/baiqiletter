@@ -16,3 +16,5 @@ Here are some ideas to get you started:
 -->
 
 ![](https://komarev.com/ghpvc/?username=baiqiletter)
+
+[![Tokens Stats](https://tokens.ci/api/embed/baiqiletter/svg?graph=1&tokens=compact&cost=compact)](https://tokens.ci/u/baiqiletter)
